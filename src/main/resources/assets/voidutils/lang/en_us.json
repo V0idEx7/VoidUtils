@@ -1,0 +1,7 @@
+{
+  "key.voidutils.toggle_hud": "Toggle VoidUtils HUD",
+  "key.voidutils.set_waypoint": "Save waypoint here",
+  "key.voidutils.clear_waypoint": "Clear waypoint",
+  "key.voidutils.toggle_flight": "Toggle single-player flight",
+  "key.voidutils.toggle_player_esp": "Toggle Player ESP"
+}

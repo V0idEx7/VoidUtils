@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "voidutils",
+  "version": "${version}",
+  "name": "VoidUtils",
+  "description": "Client-side HUD, waypoint, single-player flight, and single-player player-outline utilities.",
+  "authors": [
+    "Void"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.voidutils.VoidUtilsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
